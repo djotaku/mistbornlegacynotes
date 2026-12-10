@@ -1,0 +1,6 @@
+- Cadme and Anastas eloped
+- characters lost the nobility debate
+- Dhallox refused to admit the superiority of nobles to Delina
+- Torvin won the cane battle against Silla Buvidas
+- characters did not sway Guiverre
+- 
