@@ -3,4 +3,4 @@
 - Dhallox refused to admit the superiority of nobles to Delina
 - Torvin won the cane battle against Silla Buvidas
 - characters did not sway Guiverre
-- 
+- characters jumped out of the window to the hedge maze 
