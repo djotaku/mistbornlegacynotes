@@ -1,3 +1,7 @@
 videos/
 *.mkv
 *.wav
+
+# large pictures I don't want to add to the repo
+Larn_ch_02_ball.png
+Escaping_Hazkillers_ch_02.png
