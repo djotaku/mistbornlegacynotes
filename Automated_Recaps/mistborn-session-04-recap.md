@@ -10,6 +10,8 @@ The party spent the lead-up polishing their reputations. Tarnish traded his rags
 
 For the masks, Torvin went as a koloss: blue suit, red highlights, and a mask of rough blue skin, a look Eric called audacious in the best possible way. Dhallox wore a guard-style suit in blue rather than white, with a mask that was a fox on one side and a cat on the other, shifting between the two. Tarnish dressed as closely as he could to the serving staff and picked the plainest mask available. Larn, ever the artist, had found some nice curtains and turned them into a poncho of dark green and gold with wooden toggles, with the leftover cloth as a ninja-turtle eye covering.
 
+![](images/Larn_ch_02_ball_small.png)
+
 Balls have been banned inside Luthadel proper as a symbol of the old highborn order, so Cadme's carriage carried them an hour out of town to Cirrus Manor, a dark estate surrounded by a makeshift wall topped with broken glass and patrolled by haze killers. Cadme did the talking at the gate (invitation, plus the urn for delivery to the host), and then the doors opened onto warmth, light, and music spilling out into the mist.
 
 ## Dinner and a Headcount
@@ -65,6 +67,8 @@ The party spent five minutes reading it. The eternity spike is made of a metal t
 A raven's call sounded through the stained glass, and then again: Cadme's danger signal. Lord Seeris apologized for the little ruse. They were playing cat and mouse with an exceptionally dangerous cat lady, he said, and Delina would be there any moment. "I never bet on the mouse."
 
 The party took the notebook and ran. There was only one way in, and people were coming up it, so Torvin suggested the window. The Allomancers in the group were confident of their landings. Tarnish observed that he had jumped out of plenty of windows in his life. They went through the glass, and an action-movie fall dropped them into the garden maze below.
+
+![](images/Escaping_Hazkillers_ch_02_small.png)
 
 ## Cliffhanger
 
