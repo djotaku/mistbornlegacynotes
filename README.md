@@ -4,5 +4,4 @@ If you want to add your notes put them in the players directory - make a folder 
 
 # For Next Session
 
-We go to a masquerade ball!
-
+We try to get away from the masquerade ball!
